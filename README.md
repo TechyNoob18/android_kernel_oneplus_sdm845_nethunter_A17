@@ -1,4 +1,4 @@
-# Kali NetHunter Kernel for OnePlus 6 / 6T (enchilada / fajita)
+# Android 17 Kali NetHunter Kernel for OnePlus 6 / 6T (enchilada / fajita)
 
 **Kernel:** `4.19.325-NetHunter`
 **ROM:** LineageOS 24 (Android 17)
