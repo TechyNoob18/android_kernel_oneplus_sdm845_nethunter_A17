@@ -7,6 +7,11 @@
 
 ---
 
+
+## Target ROM Compatibility
+- **Target ROM:** [Unofficial LineageOS 24 (Android 17) for OnePlus 6T (`fajita`) / OnePlus 6 (`enchilada`)](https://xdaforums.com/t/rom-unofficial-fajita-17-lineageos-24.4765366/)
+- **Why This Kernel Exists:** Official Kali NetHunter kernels currently target **LineageOS 22.2 (Android 15)**; this `4.19.325-NetHunter` kernel brings full NetHunter, HID, and USB Wi-Fi monitor/injection support to **Unofficial LineageOS 24 (Android 17)**.
+
 ## Features
 
 - **`SYSVIPC`**, **`USER_NS`**, **`POSIX_MQUEUE`** — container and namespace support
